@@ -35,13 +35,13 @@ Tags: Angular, TypeScript, Storybook, SCSS
 Set up a company-wide Claude Code plugin marketplace and built its frontend plugin: hooks, agents and workflows that cut typical feature delivery from 1–2 days to 1–2 hours for 10 developers while keeping new code above 80% test coverage.
 Tags: Claude Code, Agents, Hooks, Workflows
 
-### Internal AI Assistants (Angular / RAG)
-Built the Angular frontends for two internal AI assistants: a multi-model chat with model switching, and a RAG assistant with per-department document management that grew from a Licensing proof of concept to Underwriting and Audit.
-Tags: Angular, TypeScript, RAG, Azure AI
-
 ### Frontend Platform & Monorepo (Nx / GitHub Actions)
 Architected micro-libraries for auth, error handling, metrics and real-time messaging, co-led their move into an Nx monorepo, and replaced manual npm releases with automated CI/CD gated by SonarQube, Xray and unit tests.
 Tags: Nx, GitHub Actions, SignalR, Datadog
+
+### Internal AI Assistants (Angular / RAG)
+Built the Angular frontends for two internal AI assistants: a multi-model chat with model switching, and a RAG assistant with per-department document management that grew from a Licensing proof of concept to Underwriting and Audit.
+Tags: Angular, TypeScript, RAG, Azure AI
 
 ### Online Application System (Angular / TypeScript)
 Led frontend development replacing a paper-based life insurance process. Instant decision rates rose from under 4% to 46%, and exam-free applications from 0% to 80%.

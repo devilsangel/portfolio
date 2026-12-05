@@ -56,22 +56,33 @@ function ProjectCard({ project, index }) {
 
         {/* Visual */}
         <div
-          className="w-full rounded-md flex items-center justify-center mb-4 md:mb-5 border transition-colors duration-500"
+          className="w-full rounded-md flex items-center justify-center mb-4 md:mb-5 border overflow-hidden transition-colors duration-500"
           style={{
             aspectRatio: "16/9",
             background: `linear-gradient(160deg, ${project.accent}0D, ${project.accent}05)`,
             borderColor: hovered ? project.accent + "44" : "#E4DDD5",
           }}
         >
-          <span
-            className="font-serif text-6xl md:text-7xl font-extralight italic transition-opacity duration-500"
-            style={{
-              color: project.accent,
-              opacity: hovered ? 0.45 : 0.15,
-            }}
-          >
-            {project.title.charAt(0)}
-          </span>
+          {project.image ? (
+            <img
+              src={project.image}
+              alt={project.imageAlt ?? `${project.title} screenshot`}
+              loading="lazy"
+              decoding="async"
+              className="w-full h-full object-cover object-top transition-transform duration-700"
+              style={{ transform: hovered ? "scale(1.03)" : "scale(1)" }}
+            />
+          ) : (
+            <span
+              className="font-serif text-6xl md:text-7xl font-extralight italic transition-opacity duration-500"
+              style={{
+                color: project.accent,
+                opacity: hovered ? 0.45 : 0.15,
+              }}
+            >
+              {project.title.charAt(0)}
+            </span>
+          )}
         </div>
 
         {/* Info */}
