@@ -55,7 +55,7 @@ export default function Hero() {
               className="inline-block w-6 md:w-9 h-px"
               style={{ background: "#BF4A2F" }}
             />
-            Frontend Engineer · 8+ years
+            Senior Frontend Engineer · 8+ years
           </p>
 
           <h1
