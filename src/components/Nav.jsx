@@ -1,5 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
+import Logo from "./Logo";
 
 function MobileMenu({ open, onClose, scrollTo }) {
   if (!open) return null;
@@ -86,9 +87,10 @@ export default function Nav() {
       >
         <Link
           to="/"
-          className="font-serif text-base font-normal"
+          className="flex items-center gap-2.5 font-serif text-base font-normal"
           style={{ color: "#2C2621", letterSpacing: "0.5px" }}
         >
+          <Logo size={28} />
           kevin joseph
         </Link>
 
