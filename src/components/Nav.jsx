@@ -90,7 +90,7 @@ export default function Nav() {
           className="flex items-center gap-2.5 font-serif text-base font-normal"
           style={{ color: "#2C2621", letterSpacing: "0.5px" }}
         >
-          <Logo size={28} />
+          <Logo size={34} />
           kevin joseph
         </Link>
 
