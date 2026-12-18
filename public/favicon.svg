@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32">
-  <rect width="32" height="32" rx="6" fill="#2C2621"/>
-  <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" font-family="Georgia, serif" font-size="18" font-weight="600" fill="#FAF7F2">KJ</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <circle cx="60" cy="60" r="57" fill="#2C2621"/>
+  <line x1="28" y1="38" x2="28" y2="82" stroke="#FAF7F2" stroke-width="11" stroke-linecap="round"/>
+  <polyline points="67,38 43,60 67,82" fill="none" stroke="#BF4A2F" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+  <polyline points="93,38 69,60 93,82" fill="none" stroke="#BF4A2F" stroke-opacity="0.75" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
